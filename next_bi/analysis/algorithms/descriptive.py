@@ -1,4 +1,6 @@
-from analysis.core.strategy_interface import AnalysisStrategy
+from next_bi.analysis.core.base import AnalysisStrategy
+
+
 class DescriptiveAlgorithm(AnalysisStrategy):
     """
     Algoritmo descriptivo de ejemplo.

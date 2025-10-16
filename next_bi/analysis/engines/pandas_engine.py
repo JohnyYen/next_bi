@@ -1,4 +1,6 @@
-class PandasEngine():
+from next_bi.analysis.core.base import EngineBase
+
+class PandasEngine(EngineBase):
     """
     Motor para preparar datos con Pandas.
     """
