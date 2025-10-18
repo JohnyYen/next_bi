@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-16 12:51:08.345308",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name1",
+  "source_type",
+  "doctype_reference",
+  "attach_file",
+  "api_url",
+  "dashboard_link",
+  "report_reference"
+ ],
+ "fields": [
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Select",
+   "label": "Source Type",
+   "options": "Doctype\nDashboard\nFile\nReport\nAPI"
+  },
+  {
+   "depends_on": "eval:doc.source_type === \"Doctype\"",
+   "fieldname": "doctype_reference",
+   "fieldtype": "Link",
+   "label": "Doctype Reference",
+   "options": "DocType"
+  },
+  {
+   "depends_on": "eval:doc.source_type === \"File\"",
+   "fieldname": "attach_file",
+   "fieldtype": "Attach",
+   "label": "Attach File"
+  },
+  {
+   "depends_on": "eval:doc.source_type === \"API\"",
+   "fieldname": "api_url",
+   "fieldtype": "Data",
+   "label": "API URL"
+  },
+  {
+   "depends_on": "eval:doc.source_type === \"Dashboard\"",
+   "fieldname": "dashboard_link",
+   "fieldtype": "Link",
+   "label": "Dashboard Link",
+   "options": "Dashboard"
+  },
+  {
+   "depends_on": "eval:doc.source_type === \"Report\"",
+   "fieldname": "report_reference",
+   "fieldtype": "Link",
+   "label": "Report Reference",
+   "options": "Report"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-16 13:01:11.355910",
+ "modified_by": "Administrator",
+ "module": "Analysis",
+ "name": "Data Source",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

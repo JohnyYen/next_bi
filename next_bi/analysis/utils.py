@@ -1,0 +1,1 @@
+# Función que a partir de los datos genere una nueva grafica

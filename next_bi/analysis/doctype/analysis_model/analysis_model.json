@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-16 12:58:23.434084",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name1",
+  "analysis_type",
+  "parameters",
+  "trained_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "analysis_type",
+   "fieldtype": "Link",
+   "label": "Analysis Type",
+   "options": "Analysis Type"
+  },
+  {
+   "fieldname": "parameters",
+   "fieldtype": "JSON",
+   "label": "Parameters"
+  },
+  {
+   "fieldname": "trained_on",
+   "fieldtype": "Link",
+   "label": "Trained on",
+   "options": "Data Source"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-16 13:02:12.115436",
+ "modified_by": "Administrator",
+ "module": "Analysis",
+ "name": "Analysis Model",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

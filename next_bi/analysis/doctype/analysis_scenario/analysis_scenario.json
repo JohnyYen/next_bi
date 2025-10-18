@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-16 13:03:02.744251",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ytni",
+  "amended_from",
+  "scenario_name",
+  "analysis_type",
+  "data_source",
+  "config_json"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ytni",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Analysis Scenario",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "scenario_name",
+   "fieldtype": "Data",
+   "label": "Scenario Name"
+  },
+  {
+   "fieldname": "analysis_type",
+   "fieldtype": "Link",
+   "label": "Analysis Type",
+   "options": "Analysis Type"
+  },
+  {
+   "fieldname": "data_source",
+   "fieldtype": "Link",
+   "label": "Data Source",
+   "options": "Data Source"
+  },
+  {
+   "fieldname": "config_json",
+   "fieldtype": "JSON",
+   "label": "Config JSON"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-10-16 13:05:00.944602",
+ "modified_by": "Administrator",
+ "module": "Analysis",
+ "name": "Analysis Scenario",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

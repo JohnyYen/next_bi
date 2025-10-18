@@ -1,6 +1,6 @@
 from analysis.engines.pandas_engine import PandasEngine
 from analysis.adapter.pandas_adapter import PandasAdapter
-from analysis.llm.llm_dummy import DummyLLM
+from next_bi.analysis.llm.providers.testing_provider import TestProvider
 
 class AnalysisService:
     """
@@ -10,9 +10,9 @@ class AnalysisService:
     def __init__(self, strategy):
         self.engine = PandasEngine()
         self.strategy = strategy
-        self.llm = DummyLLM()
+        self.llm = TestProvider()
 
-    def run_analysis(self, df, config: dict):
+    def run_analysis(self, df, analyze_type : str) -> dict:
         # Preprocesar con el engine
         df_clean = self.engine.preprocess(df, config)
 

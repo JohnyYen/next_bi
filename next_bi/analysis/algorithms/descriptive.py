@@ -1,22 +1,11 @@
-from next_bi.analysis.core.base import AnalysisStrategy
+from next_bi.analysis.core.base import AnalysisBase, EngineBase
 
+class DescriptiveAnalysis(AnalysisBase):
+    def __init__(self, engine : EngineBase):
+        self.engine : EngineBase = engine
 
-class DescriptiveAlgorithm(AnalysisStrategy):
-    """
-    Algoritmo descriptivo de ejemplo.
-    """
-
-    def run(self, adapter, config: dict):
-        result = {
-            "summary_numeric": adapter.describe(),
-            "categorical_distributions": {},
-            "correlation": None
+    def run(self):
+        # return self.engine.describe()
+        return {
+            "message": "Todo funciona correctamente"
         }
-
-        if config.get("correlation", False):
-            result["correlation"] = adapter.correlation()
-
-        for col in config.get("categorical_columns", []):
-            result["categorical_distributions"][col] = adapter.value_counts(col)
-
-        return result
